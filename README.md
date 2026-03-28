@@ -1,5 +1,7 @@
 # Ralph — Iterative AI Implementation Agent for VS Code Copilot
 
+[![gitcgr](https://gitcgr.com/badge/williamg97/ralph-copilot.svg)](https://gitcgr.com/williamg97/ralph-copilot)
+
 > **🚧 Work in Progress** — Agent instructions, QA tiers, and loop behavior may change between versions.
 
 > **⚠️ Token Usage:** A full pipeline run consumes roughly **4–6x** the tokens of single-agent Ralph implementations. Use a strong model (Claude Opus 4.6 etc) for **PRD, and Plan** agents where reasoning quality matters. Use a cheaper model for the **Ralph loop agent** where most tokens are spent, since the orchestration and inspection tasks are more about structured execution than deep reasoning.
